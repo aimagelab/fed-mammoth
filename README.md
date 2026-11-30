@@ -35,6 +35,7 @@
 + RegMean
 + DER
 + EWC
++ IEWC ([paper](https://arxiv.org/abs/2611.16039))
 + L2P
 + CODA-Prompt
 + TARGET
