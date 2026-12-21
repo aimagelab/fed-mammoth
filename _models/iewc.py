@@ -184,6 +184,8 @@ class IEWC(EWC):
         # kappa: relative damping, tau = kappa * median of the nonzero output-gradient scales of the task
         # sample_weighting: `uniform` or residual-diversity weighting (`rdw`); `rdw` stores
         #   rdw_max_basis x num_params floats on CPU, which is large for ViTs
+        if sample_weighting not in ("uniform", "rdw"):
+            raise ValueError(f"Unknown sample weighting: {sample_weighting}")
         self.kappa = kappa
         self.sample_weighting = sample_weighting
         self.rdw_max_basis = rdw_max_basis
